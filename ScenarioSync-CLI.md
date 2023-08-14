@@ -1,4 +1,3 @@
-## ScenarioSync CLI 
 ### Usage
 ```bash
 scenariosync <command> [options]
