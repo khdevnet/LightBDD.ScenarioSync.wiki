@@ -34,12 +34,14 @@ scenariosync <command> [options]
 #### Create empty scenariosync config file
 
 ```bash
+dotnet scenariosync init
 dotnet scenariosync init --config ./scenariosync.json.user
 ```
 
 #### Create/update scenarios to Azure Devops 'LightBddSync' Root Test Suite
 
 ```bash
+dotnet scenariosync push
 dotnet scenariosync push --config ./scenariosync.json.user
 ```
 
@@ -47,4 +49,5 @@ dotnet scenariosync push --config ./scenariosync.json.user
 
 ```bash
 dotnet scenariosync clean
+dotnet scenariosync clean --config ./scenariosync.json.user
 ```
