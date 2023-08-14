@@ -24,7 +24,7 @@ dotnet test
 dotnet new tool-manifest
 ```
 ```powershell
-dotnet tool install --local scenariosync
+dotnet tool install --local LightBDD.ScenarioSync.Cli
 ```
 4. Synchronize scenarios with Azure Devops Test Plan
 ```powershell
