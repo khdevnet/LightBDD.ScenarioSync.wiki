@@ -1,11 +1,11 @@
 
-### Usage
+## Usage
 
 ```bash
 scenariosync <command> [options]
 ```
 
-### Commands
+## Commands
 
 | Command     | Notes                                                                                            |
 |-------------|--------------------------------------------------------------------------------------------------|
@@ -13,13 +13,13 @@ scenariosync <command> [options]
 | ```push```  | Create or update exist features from LightBDD FeaturesReport.xml to Azure DevOps Root Test Suite |
 | ```clean``` | Delete all Test Suites and Test Cases from Root Azure DevOps Test Suite                          |
 
-### Options
+#### Options
 
 | Option         | Notes                                                                                                                        |
 |----------------|------------------------------------------------------------------------------------------------------------------------------|
 | ```--config``` | [optional] <br/>Create empty scenario sync config file using path specified in argument. Default: "./scenariosync.json.user" |
 
-### scenariosync.json.user config file
+## scenariosync.json.user config file
 
 | Field               | Notes                                                                                                                                                               |
 |---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
