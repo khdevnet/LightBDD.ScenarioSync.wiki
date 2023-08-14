@@ -40,7 +40,7 @@ dotnet scenariosync init --config ./scenariosync.json.user
 #### Create/update scenarios to Azure Devops 'LightBddSync' Root Test Suite
 
 ```bash
-dotnet scenariosync push
+dotnet scenariosync push --config ./scenariosync.json.user
 ```
 
 #### Remove all scenarios the 'LightBddSync' Root TestSuite from Azure Devops
