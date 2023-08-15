@@ -1,8 +1,8 @@
 
 ## Usage
 
-```bash
-scenariosync <command> [options]
+```powershell
+scenariosync <command>
 ```
 
 ## Commands
@@ -13,13 +13,7 @@ scenariosync <command> [options]
 | ```push```  | Create or update exist features from LightBDD FeaturesReport.xml to Azure DevOps Root Test Suite |
 | ```clean``` | Delete all Test Suites and Test Cases from Root Azure DevOps Test Suite                          |
 
-#### Options
-
-| Option         | Notes                                                                                                                        |
-|----------------|------------------------------------------------------------------------------------------------------------------------------|
-| ```--config``` | [optional] <br/>Create empty scenario sync config file using path specified in argument. Default: "./scenariosync.json.user" |
-
-## scenariosync.json.user config file
+## Config file "scenariosync.json.user"
 
 | Field               | Notes                                                                                                                                                               |
 |---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -35,19 +29,16 @@ scenariosync <command> [options]
 
 ```bash
 dotnet scenariosync init
-dotnet scenariosync init --config ./scenariosync.json.user
 ```
 
 #### Create/update scenarios to Azure Devops 'LightBddSync' Root Test Suite
 
 ```bash
 dotnet scenariosync push
-dotnet scenariosync push --config ./scenariosync.json.user
 ```
 
 #### Remove all scenarios the 'LightBddSync' Root TestSuite from Azure Devops
 
 ```bash
 dotnet scenariosync clean
-dotnet scenariosync clean --config ./scenariosync.json.user
 ```
