@@ -15,6 +15,17 @@ scenariosync <command>
 
 ## Config file "scenariosync.json.user"
 
+#### Config file
+```json
+{
+  "projectUrl": "https://dev.azure.com/organization-name/project-name",
+  "patToken": "personal token with permissions TestManagement write\u0026read, WorkItems write\u0026read",
+  "testPlanId": 1,
+  "reportPath": "./Reports/FeaturesReport.xml",
+  "rootTestSuite": "LightBddSync"
+}
+```
+
 | Field               | Notes                                                                                                                                                               |
 |---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ```projectUrl```    | [required] <br/>Url to Azure DevOps project in a format "https://dev.azure.com/organization-name/project-name"                                                      |
